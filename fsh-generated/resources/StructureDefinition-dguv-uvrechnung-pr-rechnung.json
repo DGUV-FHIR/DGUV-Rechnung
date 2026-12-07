@@ -1,0 +1,23 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "dguv-uvrechnung-pr-rechnung",
+  "url": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-rechnung",
+  "name": "DGUV_UVRechnung_PR_Rechnung",
+  "title": "DGUV UV-Rechnung",
+  "status": "draft",
+  "description": "Profil einer Rechnung zur Abrechnung von UV-Leistungen.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "Invoice",
+  "baseDefinition": "http://fhir.dguv.de/Rechnung/StructureDefinition/uv-invoice",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Invoice",
+        "path": "Invoice"
+      }
+    ]
+  }
+}
