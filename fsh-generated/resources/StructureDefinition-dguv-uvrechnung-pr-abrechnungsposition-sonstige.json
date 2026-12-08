@@ -1,0 +1,23 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "dguv-uvrechnung-pr-abrechnungsposition-sonstige",
+  "url": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige",
+  "name": "DGUV_UVRechnung_PR_AbrechnungspositionSonstige",
+  "title": "Abrechnungsposition Sonstige",
+  "status": "draft",
+  "description": "ChargeItem-Profil für eine sonstige UV-Rechnungsposition.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "ChargeItem",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/ChargeItem",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "ChargeItem",
+        "path": "ChargeItem"
+      }
+    ]
+  }
+}

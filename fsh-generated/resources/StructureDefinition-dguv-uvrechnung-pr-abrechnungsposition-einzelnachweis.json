@@ -1,0 +1,109 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
+  "url": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
+  "name": "DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis",
+  "title": "Abrechnungsposition Einzelnachweis",
+  "status": "draft",
+  "description": "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "ChargeItem",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/ChargeItem",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "ChargeItem",
+        "path": "ChargeItem",
+        "constraint": [
+          {
+            "key": "einzelfall-note-required-without-goae",
+            "severity": "error",
+            "human": "Bei einer Codierung ohne GOÄ ist eine Bemerkung erforderlich.",
+            "expression": "code.coding.where(system = 'https://fhir.dguv.de/CodeSystem/uv-goae').empty() implies note.exists()",
+            "source": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis"
+          }
+        ]
+      },
+      {
+        "id": "ChargeItem.code.coding",
+        "path": "ChargeItem.code.coding",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "system"
+            }
+          ],
+          "rules": "closed"
+        },
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "UVGOAE",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-goae"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1
+      },
+      {
+        "id": "ChargeItem.code.coding:Einzelnachweis",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "Einzelnachweis",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Einzelnachweis.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-cost-line-type"
+      },
+      {
+        "id": "ChargeItem.code.coding:Einzelnachweis.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1,
+        "patternCode": "individual-proof"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "Sonstiges",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-cost-line-type"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1,
+        "patternCode": "other-cost"
+      },
+      {
+        "id": "ChargeItem.note",
+        "path": "ChargeItem.note",
+        "max": "1",
+        "mustSupport": true
+      }
+    ]
+  }
+}

@@ -8,12 +8,36 @@
     "endLine": 54
   },
   {
+    "outputFile": "StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis.json",
+    "fshName": "DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis",
+    "fshType": "Profile",
+    "fshFile": "DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis.fsh",
+    "startLine": 6,
+    "endLine": 37
+  },
+  {
+    "outputFile": "StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-pauschale.json",
+    "fshName": "DGUV_UVRechnung_PR_AbrechnungspositionPauschale",
+    "fshType": "Profile",
+    "fshFile": "DGUV_UVRechnung_PR_AbrechnungspositionPauschale.fsh",
+    "startLine": 1,
+    "endLine": 5
+  },
+  {
+    "outputFile": "StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-sonstige.json",
+    "fshName": "DGUV_UVRechnung_PR_AbrechnungspositionSonstige",
+    "fshType": "Profile",
+    "fshFile": "DGUV_UVRechnung_PR_AbrechnungspositionSonstige.fsh",
+    "startLine": 1,
+    "endLine": 5
+  },
+  {
     "outputFile": "StructureDefinition-dguv-uvrechnung-pr-rechnung.json",
     "fshName": "DGUV_UVRechnung_PR_Rechnung",
     "fshType": "Profile",
     "fshFile": "DGUV_UVRechnung_PR_Rechnung.fsh",
     "startLine": 1,
-    "endLine": 5
+    "endLine": 34
   },
   {
     "outputFile": "StructureDefinition-uv-charge-item.json",

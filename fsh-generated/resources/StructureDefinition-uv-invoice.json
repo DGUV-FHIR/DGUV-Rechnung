@@ -79,7 +79,9 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/uv-charge-item"
+              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
+              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-pauschale",
+              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige"
             ]
           }
         ],

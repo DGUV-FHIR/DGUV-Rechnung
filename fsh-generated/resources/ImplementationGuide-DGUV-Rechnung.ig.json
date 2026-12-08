@@ -21,6 +21,30 @@
     "resource": [
       {
         "reference": {
+          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis"
+        },
+        "name": "Abrechnungsposition Einzelnachweis",
+        "description": "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-pauschale"
+        },
+        "name": "Abrechnungsposition Pauschale",
+        "description": "ChargeItem-Profil für eine pauschale UV-Rechnungsposition.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige"
+        },
+        "name": "Abrechnungsposition Sonstige",
+        "description": "ChargeItem-Profil für eine sonstige UV-Rechnungsposition.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/dguv-uvrechnung-pr-rechnung"
         },
         "name": "DGUV UV-Rechnung",

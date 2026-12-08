@@ -3,9 +3,9 @@ Description: "Bei einer Codierung ohne GOÄ ist eine Bemerkung erforderlich."
 Severity: #error
 Expression: "code.coding.where(system = 'https://fhir.dguv.de/CodeSystem/uv-goae').empty() implies note.exists()"
 
-Profile: GUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis
+Profile: DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis
 Parent: ChargeItem
-Id: guv-uvrechnung-pr-abrechnungsposition-einzelnachweis
+Id: dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis
 Title: "Abrechnungsposition Einzelnachweis"
 Description: "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis."
 
