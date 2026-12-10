@@ -1,10 +1,10 @@
-Profile: DGUV-Rechnung-PR-VersichertePerson
+Profile: DGUV_DGUVRechnung_PR_VersichertePerson
 Parent: DGUV_Basis_PR_VersichertePerson
-Id: DGUV-Rechnung-PR-VersichertePerson
+Id: DGUV-DGUVRechnung-PR-VersichertePerson
 Title: "Versicherte Person"
 Description: "Dieses Profil beschreibt die versicherte Person im Zusammenhang mit dem stationären Operationsbericht."
 
-* ^url = "http://fhir.dguv.de/Rechnung/Patient/DGUV-Rechnung-PR-VersichertePerson"
+* ^url = "http://fhir.dguv.de/DGUVRechnung/Patient/DGUV-DGUVRechnung-PR-VersichertePerson"
 * ^version = "0.1"
 * ^status = #draft
 * ^publisher = "Deutsche Gesetzliche Unfallversicherung e.V. (DGUV)"

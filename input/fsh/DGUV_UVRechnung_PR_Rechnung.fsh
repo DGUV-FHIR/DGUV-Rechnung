@@ -1,8 +1,10 @@
-Profile: DGUV_UVRechnung_PR_Rechnung
+Profile: DGUV_DGUVRechnung_PR_Rechnung
 Parent: Invoice
-Id: dguv-uvrechnung-pr-rechnung
+Id: DGUV-DGUVRechnung-PR-Rechnung
 Title: "DGUV UV-Rechnung"
 Description: "Profil einer Rechnung zur Abrechnung von UV-Leistungen."
+
+* ^url = "http://fhir.dguv.de/DGUVRechnung/Invoice/DGUV-DGUVRechnung-PR-Rechnung"
 
 * status 1..1 MS
 //* status = #issued
@@ -25,7 +27,7 @@ Description: "Profil einer Rechnung zur Abrechnung von UV-Leistungen."
 
 //Reference auf die ChargeItem, das in der Rechnung abgerechnet wird. Todo: Entsprechendes Profil erstellen
 * lineItem.chargeItemReference 1..1 MS
-* lineItem.chargeItemReference only Reference(DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis or DGUV_UVRechnung_PR_AbrechnungspositionPauschale or DGUV_UVRechnung_PR_AbrechnungspositionSonstige)
+* lineItem.chargeItemReference only Reference(DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis or DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale or DGUV_DGUVRechnung_PR_AbrechnungspositionSonstige)
 
 //Hier kommen die Preise der einzelnen Rechnungspositionen rein. Eventuell slicen für Gebühr, besondere Kosten, Summe etc. oder als code abbilden.
 * lineItem.priceComponent 1..* MS

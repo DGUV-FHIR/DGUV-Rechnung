@@ -1,13 +1,15 @@
-Invariant: einzelfall-note-required-without-goae
+Invariant: BemerkungOhneGOAEErforderlich
 Description: "Bei einer Codierung ohne GOÄ ist eine Bemerkung erforderlich."
 Severity: #error
 Expression: "code.coding.where(system = 'https://fhir.dguv.de/CodeSystem/uv-goae').empty() implies note.exists()"
 
-Profile: DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis
+Profile: DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis
 Parent: ChargeItem
-Id: dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis
+Id: DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis
 Title: "Abrechnungsposition Einzelnachweis"
 Description: "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis."
+
+* ^url = "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis"
 
 * code 1..1
 * code.coding 1..1
@@ -24,14 +26,14 @@ Description: "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachwei
 * code.coding[UVGOAE].code 1..1
 
 * code.coding[Einzelnachweis].system 1..1
-* code.coding[Einzelnachweis].system = "https://fhir.dguv.de/CodeSystem/uv-cost-line-type" (exactly)
+* code.coding[Einzelnachweis].system = "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp" (exactly)
 * code.coding[Einzelnachweis].code 1..1
-* code.coding[Einzelnachweis].code = #individual-proof
+* code.coding[Einzelnachweis].code = #einzelnachweis
 
 * code.coding[Sonstiges].system 1..1
-* code.coding[Sonstiges].system = "https://fhir.dguv.de/CodeSystem/uv-cost-line-type" (exactly)
+* code.coding[Sonstiges].system = "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp" (exactly)
 * code.coding[Sonstiges].code 1..1
-* code.coding[Sonstiges].code = #other-cost
+* code.coding[Sonstiges].code = #sonstiges
 
 * note 0..1 MS
-* obeys einzelfall-note-required-without-goae
+* obeys BemerkungOhneGOAEErforderlich
