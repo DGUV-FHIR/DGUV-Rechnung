@@ -1,8 +1,8 @@
 {
   "resourceType": "StructureDefinition",
-  "id": "dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
-  "url": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
-  "name": "DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis",
+  "id": "DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis",
+  "url": "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis",
+  "name": "DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis",
   "title": "Abrechnungsposition Einzelnachweis",
   "status": "draft",
   "description": "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis.",
@@ -19,11 +19,11 @@
         "path": "ChargeItem",
         "constraint": [
           {
-            "key": "einzelfall-note-required-without-goae",
+            "key": "BemerkungOhneGOAEErforderlich",
             "severity": "error",
             "human": "Bei einer Codierung ohne GOÄ ist eine Bemerkung erforderlich.",
             "expression": "code.coding.where(system = 'https://fhir.dguv.de/CodeSystem/uv-goae').empty() implies note.exists()",
-            "source": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis"
+            "source": "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis"
           }
         ]
       },
@@ -35,6 +35,10 @@
             {
               "type": "value",
               "path": "system"
+            },
+            {
+              "type": "value",
+              "path": "code"
             }
           ],
           "rules": "closed"
@@ -71,13 +75,13 @@
         "id": "ChargeItem.code.coding:Einzelnachweis.system",
         "path": "ChargeItem.code.coding.system",
         "min": 1,
-        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-cost-line-type"
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
       },
       {
         "id": "ChargeItem.code.coding:Einzelnachweis.code",
         "path": "ChargeItem.code.coding.code",
         "min": 1,
-        "patternCode": "individual-proof"
+        "patternCode": "einzelnachweis"
       },
       {
         "id": "ChargeItem.code.coding:Sonstiges",
@@ -90,13 +94,13 @@
         "id": "ChargeItem.code.coding:Sonstiges.system",
         "path": "ChargeItem.code.coding.system",
         "min": 1,
-        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-cost-line-type"
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
       },
       {
         "id": "ChargeItem.code.coding:Sonstiges.code",
         "path": "ChargeItem.code.coding.code",
         "min": 1,
-        "patternCode": "other-cost"
+        "patternCode": "sonstiges"
       },
       {
         "id": "ChargeItem.note",

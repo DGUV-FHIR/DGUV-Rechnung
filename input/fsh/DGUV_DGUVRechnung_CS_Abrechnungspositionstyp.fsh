@@ -7,3 +7,4 @@ Description: "Codes zur Klassifikation von UV-Abrechnungspositionen."
 * ^content = #complete
 * #einzelnachweis "Einzelnachweis"
 * #sonstiges "Sonstiges"
+* #pauschale "Pauschale"

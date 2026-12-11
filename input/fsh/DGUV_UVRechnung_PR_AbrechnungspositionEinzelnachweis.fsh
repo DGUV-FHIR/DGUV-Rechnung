@@ -13,8 +13,11 @@ Description: "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachwei
 
 * code 1..1
 * code.coding 1..1
-* code.coding ^slicing.discriminator.type = #value
-* code.coding ^slicing.discriminator.path = "system"
+// Slices werden über CodeSystem und Code unterschieden, da Einzelnachweis und Sonstiges dasselbe CodeSystem verwenden.
+* code.coding ^slicing.discriminator[0].type = #value
+* code.coding ^slicing.discriminator[0].path = "system"
+* code.coding ^slicing.discriminator[1].type = #value
+* code.coding ^slicing.discriminator[1].path = "code"
 * code.coding ^slicing.rules = #closed
 * code.coding contains
     UVGOAE 0..1 and

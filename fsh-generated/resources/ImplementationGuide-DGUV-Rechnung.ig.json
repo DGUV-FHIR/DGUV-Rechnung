@@ -21,7 +21,7 @@
     "resource": [
       {
         "reference": {
-          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis"
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis"
         },
         "name": "Abrechnungsposition Einzelnachweis",
         "description": "ChargeItem-Profil für eine UV-Rechnungsposition mit Einzelnachweis.",
@@ -29,7 +29,7 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-pauschale"
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale"
         },
         "name": "Abrechnungsposition Pauschale",
         "description": "ChargeItem-Profil für eine pauschale UV-Rechnungsposition.",
@@ -37,7 +37,7 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige"
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige"
         },
         "name": "Abrechnungsposition Sonstige",
         "description": "ChargeItem-Profil für eine sonstige UV-Rechnungsposition.",
@@ -45,7 +45,7 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/dguv-uvrechnung-pr-rechnung"
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-Rechnung"
         },
         "name": "DGUV UV-Rechnung",
         "description": "Profil einer Rechnung zur Abrechnung von UV-Leistungen.",
@@ -69,7 +69,15 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/DGUV-Rechnung-PR-VersichertePerson"
+          "reference": "CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
+        },
+        "name": "UV-Abrechnungspositionstyp",
+        "description": "Codes zur Klassifikation von UV-Abrechnungspositionen.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-VersichertePerson"
         },
         "name": "Versicherte Person",
         "description": "Dieses Profil beschreibt die versicherte Person im Zusammenhang mit dem stationären Operationsbericht.",

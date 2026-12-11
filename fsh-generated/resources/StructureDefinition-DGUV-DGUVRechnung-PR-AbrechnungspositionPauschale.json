@@ -1,0 +1,88 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale",
+  "url": "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale",
+  "name": "DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale",
+  "title": "Abrechnungsposition Pauschale",
+  "status": "draft",
+  "description": "ChargeItem-Profil für eine pauschale UV-Rechnungsposition.",
+  "fhirVersion": "4.0.1",
+  "kind": "resource",
+  "abstract": false,
+  "type": "ChargeItem",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/ChargeItem",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "ChargeItem.code.coding",
+        "path": "ChargeItem.code.coding",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "system"
+            },
+            {
+              "type": "value",
+              "path": "code"
+            }
+          ],
+          "rules": "closed"
+        },
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "UVGOAE",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "https://fhir.dguv.de/CodeSystem/uv-goae"
+      },
+      {
+        "id": "ChargeItem.code.coding:UVGOAE.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1
+      },
+      {
+        "id": "ChargeItem.code.coding:Einzelnachweis",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "Einzelnachweis",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "Sonstiges",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1,
+        "patternCode": "sonstiges"
+      },
+      {
+        "id": "ChargeItem.note",
+        "path": "ChargeItem.note",
+        "max": "1",
+        "mustSupport": true
+      }
+    ]
+  }
+}

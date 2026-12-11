@@ -1,8 +1,8 @@
 {
   "resourceType": "StructureDefinition",
-  "id": "dguv-uvrechnung-pr-rechnung",
-  "url": "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-rechnung",
-  "name": "DGUV_UVRechnung_PR_Rechnung",
+  "id": "DGUV-DGUVRechnung-PR-Rechnung",
+  "url": "http://fhir.dguv.de/DGUVRechnung/Invoice/DGUV-DGUVRechnung-PR-Rechnung",
+  "name": "DGUV_DGUVRechnung_PR_Rechnung",
   "title": "DGUV UV-Rechnung",
   "status": "draft",
   "description": "Profil einer Rechnung zur Abrechnung von UV-Leistungen.",
@@ -67,9 +67,9 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-pauschale",
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige"
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis",
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale",
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige"
             ]
           }
         ],

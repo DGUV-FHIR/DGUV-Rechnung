@@ -1,9 +1,9 @@
 {
   "resourceType": "StructureDefinition",
-  "id": "DGUV-Rechnung-PR-VersichertePerson",
-  "url": "http://fhir.dguv.de/Rechnung/Patient/DGUV-Rechnung-PR-VersichertePerson",
+  "id": "DGUV-DGUVRechnung-PR-VersichertePerson",
+  "url": "http://fhir.dguv.de/DGUVRechnung/Patient/DGUV-DGUVRechnung-PR-VersichertePerson",
   "version": "0.1",
-  "name": "DGUV-Rechnung-PR-VersichertePerson",
+  "name": "DGUV_DGUVRechnung_PR_VersichertePerson",
   "title": "Versicherte Person",
   "status": "draft",
   "publisher": "Deutsche Gesetzliche Unfallversicherung e.V. (DGUV)",

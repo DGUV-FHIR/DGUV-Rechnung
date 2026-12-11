@@ -1,7 +1,8 @@
-[DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis]: StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis.html
-[DGUV_UVRechnung_PR_AbrechnungspositionPauschale]: StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-pauschale.html
-[DGUV_UVRechnung_PR_AbrechnungspositionSonstige]: StructureDefinition-dguv-uvrechnung-pr-abrechnungsposition-sonstige.html
-[DGUV_UVRechnung_PR_Rechnung]: StructureDefinition-dguv-uvrechnung-pr-rechnung.html
+[DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis.html
+[DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale.html
+[DGUV_DGUVRechnung_PR_AbrechnungspositionSonstige]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige.html
+[DGUV_DGUVRechnung_PR_Rechnung]: StructureDefinition-DGUV-DGUVRechnung-PR-Rechnung.html
 [UVInvoice]: StructureDefinition-uv-invoice.html
 [UVChargeItem]: StructureDefinition-uv-charge-item.html
-[DGUV-Rechnung-PR-VersichertePerson]: StructureDefinition-DGUV-Rechnung-PR-VersichertePerson.html
+[DGUV_DGUVRechnung_CS_Abrechnungspositionstyp]: CodeSystem-DGUV-DGUVRechnung-CS-Abrechnungspositionstyp.html
+[DGUV_DGUVRechnung_PR_VersichertePerson]: StructureDefinition-DGUV-DGUVRechnung-PR-VersichertePerson.html

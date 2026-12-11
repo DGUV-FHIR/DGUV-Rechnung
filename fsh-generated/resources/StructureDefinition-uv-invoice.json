@@ -79,9 +79,9 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-einzelnachweis",
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-pauschale",
-              "http://fhir.dguv.de/Rechnung/StructureDefinition/dguv-uvrechnung-pr-abrechnungsposition-sonstige"
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis",
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale",
+              "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige"
             ]
           }
         ],

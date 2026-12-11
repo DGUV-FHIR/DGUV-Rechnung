@@ -31,6 +31,16 @@ Description: "Profil einer Rechnung zur Abrechnung von UV-Leistungen."
 
 //Hier kommen die Preise der einzelnen Rechnungspositionen rein. Eventuell slicen für Gebühr, besondere Kosten, Summe etc. oder als code abbilden.
 * lineItem.priceComponent 1..* MS
+* lineItem.priceComponent.type = #base-price
+* lineItem.priceComponent.code 1..1 MS
+* lineItem.priceComponent.code.coding 1..2
+* lineItem.priceComponent.code from DGUV_DGUVRechnung_VS_Rechnungskostenart (required)
+* lineItem.priceComponent.code.coding.system 1..1
+* lineItem.priceComponent.code.coding.system = "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart" (exactly)
+
+* lineItem.priceComponent.amount
+
+
 
 //Rechnungsbetrag (Netto)
 * totalNet 1..1 MS

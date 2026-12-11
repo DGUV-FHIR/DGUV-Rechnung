@@ -1,0 +1,22 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "complete",
+  "name": "DGUV_DGUVRechnung_CS_Abrechnungspositionstyp",
+  "id": "DGUV-DGUVRechnung-CS-Abrechnungspositionstyp",
+  "title": "UV-Abrechnungspositionstyp",
+  "description": "Codes zur Klassifikation von UV-Abrechnungspositionen.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp",
+  "concept": [
+    {
+      "code": "einzelnachweis",
+      "display": "Einzelnachweis"
+    },
+    {
+      "code": "sonstiges",
+      "display": "Sonstiges"
+    }
+  ],
+  "caseSensitive": true,
+  "count": 2
+}
