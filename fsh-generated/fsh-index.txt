@@ -1,8 +1,10 @@
 Output File                                                                      Name                                                    Type        FSH File                                                  Lines
+ChargeItem-DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale.json               DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale      Instance    DGUV_UVRechnung_Bsp_Rechnung.fsh                          61 - 69
 CodeSystem-DGUV-DGUVRechnung-CS-Abrechnungspositionstyp.json                     DGUV_DGUVRechnung_CS_Abrechnungspositionstyp            CodeSystem  DGUV_DGUVRechnung_CS_Abrechnungspositionstyp.fsh          1 - 10
 CodeSystem-DGUV-DGUVRechnung-CS-Rechnungsart.json                                DGUV_DGUVRechnung_CS_Rechnungsart                       CodeSystem  DGUV_DGUVRechnung_CS_Rechnungsart.fsh                     1 - 10
 CodeSystem-DGUV-DGUVRechnung-CS-Rechnungskostenart.json                          DGUV_DGUVRechnung_CS_Rechnungskostenart                 CodeSystem  DGUV_DGUVRechnung_CS_Rechnungskostenart.fsh               1 - 9
 CodeSystem-DGUV-DGUVRechnung-CS-Versicherungsfall.json                           DGUV_DGUVRechnung_CS_Versicherungsfall                  CodeSystem  DGUV_DGUVRechnung_CS_Versicherungsfall.fsh                1 - 9
+Invoice-DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale.json                DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale    Instance    DGUV_UVRechnung_Bsp_Rechnung.fsh                          1 - 59
 StructureDefinition-DGUV-DGUVRechnung-EX-Versicherungsfall.json                  DGUV_DGUVRechnung_EX_Versicherungsfall                  Extension   DGUV_DGUVRechnung_EX_Versicherungsfall.fsh                1 - 14
 StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis.json  DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis  Profile     DGUV_UVRechnung_PR_AbrechnungspositionEinzelnachweis.fsh  6 - 42
 StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale.json       DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale       Profile     DGUV_UVRechnung_PR_AbrechnungspositionPauschale.fsh       1 - 36

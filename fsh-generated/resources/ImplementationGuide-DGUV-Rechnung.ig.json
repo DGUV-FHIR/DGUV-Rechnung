@@ -45,6 +45,22 @@
       },
       {
         "reference": {
+          "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+        },
+        "name": "Beispiel Abrechnungsposition Pauschale",
+        "description": "Pauschale Abrechnungsposition für das Beispiel einer UV-Rechnung.",
+        "exampleCanonical": "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale"
+      },
+      {
+        "reference": {
+          "reference": "Invoice/DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale"
+        },
+        "name": "Beispielrechnung Arbeitsunfall Pauschale",
+        "description": "Beispiel einer UV-Rechnung für einen Arbeitsunfall mit pauschaler Abrechnung.",
+        "exampleCanonical": "http://fhir.dguv.de/DGUVRechnung/Invoice/DGUV-DGUVRechnung-PR-Rechnung"
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-Rechnung"
         },
         "name": "DGUV UV-Rechnung",

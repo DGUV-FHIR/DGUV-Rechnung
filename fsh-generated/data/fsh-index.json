@@ -1,5 +1,13 @@
 [
   {
+    "outputFile": "ChargeItem-DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale.json",
+    "fshName": "DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale",
+    "fshType": "Instance",
+    "fshFile": "DGUV_UVRechnung_Bsp_Rechnung.fsh",
+    "startLine": 61,
+    "endLine": 69
+  },
+  {
     "outputFile": "CodeSystem-DGUV-DGUVRechnung-CS-Abrechnungspositionstyp.json",
     "fshName": "DGUV_DGUVRechnung_CS_Abrechnungspositionstyp",
     "fshType": "CodeSystem",
@@ -30,6 +38,14 @@
     "fshFile": "DGUV_DGUVRechnung_CS_Versicherungsfall.fsh",
     "startLine": 1,
     "endLine": 9
+  },
+  {
+    "outputFile": "Invoice-DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale.json",
+    "fshName": "DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale",
+    "fshType": "Instance",
+    "fshFile": "DGUV_UVRechnung_Bsp_Rechnung.fsh",
+    "startLine": 1,
+    "endLine": 59
   },
   {
     "outputFile": "StructureDefinition-DGUV-DGUVRechnung-EX-Versicherungsfall.json",

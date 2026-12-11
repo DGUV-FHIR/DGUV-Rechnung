@@ -1,6 +1,8 @@
 [DGUV_DGUVRechnung_PR_AbrechnungspositionEinzelnachweis]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis.html
 [DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale.html
 [DGUV_DGUVRechnung_PR_AbrechnungspositionSonstige]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige.html
+[DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale]: ChargeItem-DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale.html
+[DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale]: Invoice-DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale.html
 [DGUV_DGUVRechnung_PR_Rechnung]: StructureDefinition-DGUV-DGUVRechnung-PR-Rechnung.html
 [DGUV_DGUVRechnung_CS_Rechnungskostenart]: CodeSystem-DGUV-DGUVRechnung-CS-Rechnungskostenart.html
 [DGUV_DGUVRechnung_VS_Rechnungskostenart]: ValueSet-DGUV-DGUVRechnung-VS-Rechnungskostenart.html

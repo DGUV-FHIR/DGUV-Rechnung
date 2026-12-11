@@ -1,0 +1,21 @@
+{
+  "resourceType": "ChargeItem",
+  "id": "DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale",
+  "meta": {
+    "profile": [
+      "http://fhir.dguv.de/DGUVRechnung/ChargeItem/DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale"
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp",
+        "code": "pauschale"
+      }
+    ]
+  },
+  "status": "billable",
+  "subject": {
+    "reference": "Patient/example-versicherte-person"
+  }
+}

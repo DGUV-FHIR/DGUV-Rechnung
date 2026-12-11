@@ -1,0 +1,190 @@
+{
+  "resourceType": "Invoice",
+  "id": "DGUV-DGUVRechnung-Bsp-RechnungArbeitsunfallPauschale",
+  "meta": {
+    "profile": [
+      "http://fhir.dguv.de/DGUVRechnung/Invoice/DGUV-DGUVRechnung-PR-Rechnung"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://fhir.dguv.de/DGUVRechnung/StructureDefinition/DGUV-DGUVRechnung-EX-Versicherungsfall",
+      "valueCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Versicherungsfall",
+            "code": "arbeitsunfall"
+          }
+        ]
+      }
+    }
+  ],
+  "type": {
+    "coding": [
+      {
+        "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungsart",
+        "code": "pauschale"
+      }
+    ]
+  },
+  "lineItem": [
+    {
+      "priceComponent": [
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "allgemeine-heilbehandlungskosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 100,
+            "currency": "EUR"
+          }
+        },
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "besondere-kosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 25,
+            "currency": "EUR"
+          }
+        }
+      ],
+      "chargeItemReference": {
+        "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+      }
+    },
+    {
+      "priceComponent": [
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "allgemeine-heilbehandlungskosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 100,
+            "currency": "EUR"
+          }
+        },
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "besondere-kosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 25,
+            "currency": "EUR"
+          }
+        }
+      ],
+      "chargeItemReference": {
+        "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+      }
+    },
+    {
+      "priceComponent": [
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "allgemeine-heilbehandlungskosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 100,
+            "currency": "EUR"
+          }
+        }
+      ],
+      "chargeItemReference": {
+        "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+      }
+    },
+    {
+      "priceComponent": [
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "allgemeine-heilbehandlungskosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 100,
+            "currency": "EUR"
+          }
+        }
+      ],
+      "chargeItemReference": {
+        "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+      }
+    },
+    {
+      "priceComponent": [
+        {
+          "type": "base-price",
+          "code": {
+            "coding": [
+              {
+                "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+                "code": "allgemeine-heilbehandlungskosten"
+              }
+            ]
+          },
+          "amount": {
+            "value": 100,
+            "currency": "EUR"
+          }
+        }
+      ],
+      "chargeItemReference": {
+        "reference": "ChargeItem/DGUV-DGUVRechnung-Bsp-AbrechnungspositionPauschale"
+      }
+    }
+  ],
+  "status": "issued",
+  "identifier": [
+    {
+      "system": "https://example.org/dguv-rechnung",
+      "value": "UV-2026-0001"
+    }
+  ],
+  "issuer": {
+    "reference": "Organization/example-organisation"
+  },
+  "subject": {
+    "reference": "Patient/example-versicherte-person"
+  },
+  "date": "2026-12-11",
+  "totalNet": {
+    "value": 550,
+    "currency": "EUR"
+  }
+}
