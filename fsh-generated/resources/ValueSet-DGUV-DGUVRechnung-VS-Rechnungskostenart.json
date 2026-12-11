@@ -1,0 +1,16 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "DGUV_DGUVRechnung_VS_Rechnungskostenart",
+  "id": "DGUV-DGUVRechnung-VS-Rechnungskostenart",
+  "title": "Rechnungskostenarten",
+  "description": "Zulässige Kostenarten für Preisbestandteile einer UV-Rechnung.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/ValueSet/DGUV-DGUVRechnung-VS-Rechnungskostenart",
+  "compose": {
+    "include": [
+      {
+        "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart"
+      }
+    ]
+  }
+}

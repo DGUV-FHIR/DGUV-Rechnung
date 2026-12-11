@@ -1,0 +1,22 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "complete",
+  "name": "DGUV_DGUVRechnung_CS_Rechnungskostenart",
+  "id": "DGUV-DGUVRechnung-CS-Rechnungskostenart",
+  "title": "Rechnungskostenart",
+  "description": "Kostenarten für Preisbestandteile einer UV-Rechnung.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart",
+  "concept": [
+    {
+      "code": "besondere-kosten",
+      "display": "Besondere Kosten"
+    },
+    {
+      "code": "allgemeine-heilbehandlungskosten",
+      "display": "Allgemeine Heilbehandlung Kosten"
+    }
+  ],
+  "caseSensitive": true,
+  "count": 2
+}

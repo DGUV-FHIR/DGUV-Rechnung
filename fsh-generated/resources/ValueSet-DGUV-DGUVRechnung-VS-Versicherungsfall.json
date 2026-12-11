@@ -1,0 +1,16 @@
+{
+  "resourceType": "ValueSet",
+  "status": "draft",
+  "name": "DGUV_DGUVRechnung_VS_Versicherungsfall",
+  "id": "DGUV-DGUVRechnung-VS-Versicherungsfall",
+  "title": "Versicherungsfall",
+  "description": "Zulässige Codes zur Unterscheidung von Arbeitsunfall und Berufskrankheit.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/ValueSet/DGUV-DGUVRechnung-VS-Versicherungsfall",
+  "compose": {
+    "include": [
+      {
+        "system": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Versicherungsfall"
+      }
+    ]
+  }
+}

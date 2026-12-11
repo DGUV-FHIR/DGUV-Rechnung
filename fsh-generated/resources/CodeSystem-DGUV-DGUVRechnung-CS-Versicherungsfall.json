@@ -1,0 +1,22 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "complete",
+  "name": "DGUV_DGUVRechnung_CS_Versicherungsfall",
+  "id": "DGUV-DGUVRechnung-CS-Versicherungsfall",
+  "title": "Versicherungsfall",
+  "description": "Codes zur Unterscheidung von Arbeitsunfall und Berufskrankheit.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Versicherungsfall",
+  "concept": [
+    {
+      "code": "arbeitsunfall",
+      "display": "Arbeitsunfall"
+    },
+    {
+      "code": "berufskrankheit",
+      "display": "Berufskrankheit"
+    }
+  ],
+  "caseSensitive": true,
+  "count": 2
+}

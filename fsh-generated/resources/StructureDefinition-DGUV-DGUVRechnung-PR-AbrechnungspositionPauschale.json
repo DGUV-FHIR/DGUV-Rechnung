@@ -52,11 +52,23 @@
         "min": 1
       },
       {
-        "id": "ChargeItem.code.coding:Einzelnachweis",
+        "id": "ChargeItem.code.coding:Pauschale",
         "path": "ChargeItem.code.coding",
-        "sliceName": "Einzelnachweis",
+        "sliceName": "Pauschale",
         "min": 0,
         "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Pauschale.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
+      },
+      {
+        "id": "ChargeItem.code.coding:Pauschale.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1,
+        "patternCode": "pauschale"
       },
       {
         "id": "ChargeItem.code.coding:Sonstiges",

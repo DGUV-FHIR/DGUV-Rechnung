@@ -53,6 +53,22 @@
       },
       {
         "reference": {
+          "reference": "CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart"
+        },
+        "name": "Rechnungskostenart",
+        "description": "Kostenarten für Preisbestandteile einer UV-Rechnung.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/DGUV-DGUVRechnung-VS-Rechnungskostenart"
+        },
+        "name": "Rechnungskostenarten",
+        "description": "Zulässige Kostenarten für Preisbestandteile einer UV-Rechnung.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/uv-invoice"
         },
         "name": "UV Rechnung",
@@ -77,10 +93,50 @@
       },
       {
         "reference": {
+          "reference": "CodeSystem/DGUV-DGUVRechnung-CS-Rechnungsart"
+        },
+        "name": "UV-Rechnungsart",
+        "description": "Codes zur Klassifikation der Art einer UV-Rechnung.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/DGUV-DGUVRechnung-VS-Rechnungsart"
+        },
+        "name": "UV-Rechnungsarten",
+        "description": "Zulässige Rechnungsarten für eine UV-Rechnung.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/DGUV-DGUVRechnung-PR-VersichertePerson"
         },
         "name": "Versicherte Person",
         "description": "Dieses Profil beschreibt die versicherte Person im Zusammenhang mit dem stationären Operationsbericht.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/DGUV-DGUVRechnung-EX-Versicherungsfall"
+        },
+        "name": "Versicherungsfall",
+        "description": "Kennzeichnet, ob die Rechnung aufgrund eines Arbeitsunfalls oder einer Berufskrankheit erstellt wurde.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/DGUV-DGUVRechnung-VS-Versicherungsfall"
+        },
+        "name": "Versicherungsfall",
+        "description": "Zulässige Codes zur Unterscheidung von Arbeitsunfall und Berufskrankheit.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "CodeSystem/DGUV-DGUVRechnung-CS-Versicherungsfall"
+        },
+        "name": "Versicherungsfall",
+        "description": "Codes zur Unterscheidung von Arbeitsunfall und Berufskrankheit.",
         "exampleBoolean": false
       }
     ],

@@ -20,6 +20,17 @@ Description: "Profil einer Rechnung zur Abrechnung von UV-Leistungen."
 
 * date 1..1 MS
 
+//Art der UV-Rechnung
+* type 1..1 MS
+* type.coding 1..1
+* type.coding.system 1..1
+* type.coding.system = "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungsart" (exactly)
+* type.coding.code 1..1
+* type from DGUV_DGUVRechnung_VS_Rechnungsart (required)
+
+//Versicherungsfall
+* extension contains DGUV_DGUVRechnung_EX_Versicherungsfall named versicherungsfall 1..1 MS
+
 * lineItem 1..* MS
 
 //Reihenfolge der Rechnungsposition

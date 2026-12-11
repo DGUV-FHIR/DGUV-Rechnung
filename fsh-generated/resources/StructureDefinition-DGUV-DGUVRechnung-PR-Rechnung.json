@@ -15,6 +15,37 @@
   "differential": {
     "element": [
       {
+        "id": "Invoice.extension",
+        "path": "Invoice.extension",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "url"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        },
+        "min": 1
+      },
+      {
+        "id": "Invoice.extension:versicherungsfall",
+        "path": "Invoice.extension",
+        "sliceName": "versicherungsfall",
+        "min": 1,
+        "max": "1",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://fhir.dguv.de/DGUVRechnung/StructureDefinition/DGUV-DGUVRechnung-EX-Versicherungsfall"
+            ]
+          }
+        ],
+        "mustSupport": true
+      },
+      {
         "id": "Invoice.identifier",
         "path": "Invoice.identifier",
         "min": 1,
@@ -24,6 +55,33 @@
         "id": "Invoice.status",
         "path": "Invoice.status",
         "mustSupport": true
+      },
+      {
+        "id": "Invoice.type",
+        "path": "Invoice.type",
+        "min": 1,
+        "mustSupport": true,
+        "binding": {
+          "strength": "required",
+          "valueSet": "http://fhir.dguv.de/DGUVRechnung/ValueSet/DGUV-DGUVRechnung-VS-Rechnungsart"
+        }
+      },
+      {
+        "id": "Invoice.type.coding",
+        "path": "Invoice.type.coding",
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "Invoice.type.coding.system",
+        "path": "Invoice.type.coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungsart"
+      },
+      {
+        "id": "Invoice.type.coding.code",
+        "path": "Invoice.type.coding.code",
+        "min": 1
       },
       {
         "id": "Invoice.date",
@@ -80,6 +138,33 @@
         "path": "Invoice.lineItem.priceComponent",
         "min": 1,
         "mustSupport": true
+      },
+      {
+        "id": "Invoice.lineItem.priceComponent.type",
+        "path": "Invoice.lineItem.priceComponent.type",
+        "patternCode": "base-price"
+      },
+      {
+        "id": "Invoice.lineItem.priceComponent.code",
+        "path": "Invoice.lineItem.priceComponent.code",
+        "min": 1,
+        "mustSupport": true,
+        "binding": {
+          "strength": "required",
+          "valueSet": "http://fhir.dguv.de/DGUVRechnung/ValueSet/DGUV-DGUVRechnung-VS-Rechnungskostenart"
+        }
+      },
+      {
+        "id": "Invoice.lineItem.priceComponent.code.coding",
+        "path": "Invoice.lineItem.priceComponent.code.coding",
+        "min": 1,
+        "max": "2"
+      },
+      {
+        "id": "Invoice.lineItem.priceComponent.code.coding.system",
+        "path": "Invoice.lineItem.priceComponent.code.coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungskostenart"
       },
       {
         "id": "Invoice.totalNet",

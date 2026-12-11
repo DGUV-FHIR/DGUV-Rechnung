@@ -15,8 +15,38 @@
   "differential": {
     "element": [
       {
-        "id": "ChargeItem",
-        "path": "ChargeItem"
+        "id": "ChargeItem.code.coding",
+        "path": "ChargeItem.code.coding",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "code"
+            }
+          ],
+          "rules": "closed"
+        },
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges",
+        "path": "ChargeItem.code.coding",
+        "sliceName": "Sonstiges",
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.system",
+        "path": "ChargeItem.code.coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Abrechnungspositionstyp"
+      },
+      {
+        "id": "ChargeItem.code.coding:Sonstiges.code",
+        "path": "ChargeItem.code.coding.code",
+        "min": 1,
+        "patternCode": "sonstiges"
       }
     ]
   }

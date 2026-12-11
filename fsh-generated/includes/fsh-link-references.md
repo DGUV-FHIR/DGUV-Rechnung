@@ -2,7 +2,14 @@
 [DGUV_DGUVRechnung_PR_AbrechnungspositionPauschale]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionPauschale.html
 [DGUV_DGUVRechnung_PR_AbrechnungspositionSonstige]: StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionSonstige.html
 [DGUV_DGUVRechnung_PR_Rechnung]: StructureDefinition-DGUV-DGUVRechnung-PR-Rechnung.html
+[DGUV_DGUVRechnung_CS_Rechnungskostenart]: CodeSystem-DGUV-DGUVRechnung-CS-Rechnungskostenart.html
+[DGUV_DGUVRechnung_VS_Rechnungskostenart]: ValueSet-DGUV-DGUVRechnung-VS-Rechnungskostenart.html
 [UVInvoice]: StructureDefinition-uv-invoice.html
 [UVChargeItem]: StructureDefinition-uv-charge-item.html
 [DGUV_DGUVRechnung_CS_Abrechnungspositionstyp]: CodeSystem-DGUV-DGUVRechnung-CS-Abrechnungspositionstyp.html
+[DGUV_DGUVRechnung_CS_Rechnungsart]: CodeSystem-DGUV-DGUVRechnung-CS-Rechnungsart.html
+[DGUV_DGUVRechnung_VS_Rechnungsart]: ValueSet-DGUV-DGUVRechnung-VS-Rechnungsart.html
 [DGUV_DGUVRechnung_PR_VersichertePerson]: StructureDefinition-DGUV-DGUVRechnung-PR-VersichertePerson.html
+[DGUV_DGUVRechnung_EX_Versicherungsfall]: StructureDefinition-DGUV-DGUVRechnung-EX-Versicherungsfall.html
+[DGUV_DGUVRechnung_VS_Versicherungsfall]: ValueSet-DGUV-DGUVRechnung-VS-Versicherungsfall.html
+[DGUV_DGUVRechnung_CS_Versicherungsfall]: CodeSystem-DGUV-DGUVRechnung-CS-Versicherungsfall.html

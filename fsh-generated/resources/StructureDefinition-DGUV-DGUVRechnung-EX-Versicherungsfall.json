@@ -1,0 +1,72 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "DGUV-DGUVRechnung-EX-Versicherungsfall",
+  "url": "http://fhir.dguv.de/DGUVRechnung/StructureDefinition/DGUV-DGUVRechnung-EX-Versicherungsfall",
+  "name": "DGUV_DGUVRechnung_EX_Versicherungsfall",
+  "title": "Versicherungsfall",
+  "status": "draft",
+  "description": "Kennzeichnet, ob die Rechnung aufgrund eines Arbeitsunfalls oder einer Berufskrankheit erstellt wurde.",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Invoice"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "Versicherungsfall",
+        "definition": "Kennzeichnet, ob die Rechnung aufgrund eines Arbeitsunfalls oder einer Berufskrankheit erstellt wurde."
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/StructureDefinition/DGUV-DGUVRechnung-EX-Versicherungsfall"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "valueSet": "http://fhir.dguv.de/DGUVRechnung/ValueSet/DGUV-DGUVRechnung-VS-Versicherungsfall"
+        }
+      },
+      {
+        "id": "Extension.value[x].coding",
+        "path": "Extension.value[x].coding",
+        "min": 1,
+        "max": "1"
+      },
+      {
+        "id": "Extension.value[x].coding.system",
+        "path": "Extension.value[x].coding.system",
+        "min": 1,
+        "fixedUri": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Versicherungsfall"
+      },
+      {
+        "id": "Extension.value[x].coding.code",
+        "path": "Extension.value[x].coding.code",
+        "min": 1
+      }
+    ]
+  }
+}

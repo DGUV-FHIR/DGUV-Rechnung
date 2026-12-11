@@ -15,8 +15,12 @@
     {
       "code": "sonstiges",
       "display": "Sonstiges"
+    },
+    {
+      "code": "pauschale",
+      "display": "Pauschale"
     }
   ],
   "caseSensitive": true,
-  "count": 2
+  "count": 3
 }

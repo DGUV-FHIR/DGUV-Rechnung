@@ -1,0 +1,26 @@
+{
+  "resourceType": "CodeSystem",
+  "status": "draft",
+  "content": "complete",
+  "name": "DGUV_DGUVRechnung_CS_Rechnungsart",
+  "id": "DGUV-DGUVRechnung-CS-Rechnungsart",
+  "title": "UV-Rechnungsart",
+  "description": "Codes zur Klassifikation der Art einer UV-Rechnung.",
+  "url": "http://fhir.dguv.de/DGUVRechnung/CodeSystem/DGUV-DGUVRechnung-CS-Rechnungsart",
+  "concept": [
+    {
+      "code": "pauschale",
+      "display": "Pauschale"
+    },
+    {
+      "code": "einzelnachweis",
+      "display": "Einzelnachweis"
+    },
+    {
+      "code": "individuell",
+      "display": "Individuell"
+    }
+  ],
+  "caseSensitive": true,
+  "count": 3
+}

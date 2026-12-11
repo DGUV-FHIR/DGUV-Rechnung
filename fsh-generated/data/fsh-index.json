@@ -5,7 +5,39 @@
     "fshType": "CodeSystem",
     "fshFile": "DGUV_DGUVRechnung_CS_Abrechnungspositionstyp.fsh",
     "startLine": 1,
+    "endLine": 10
+  },
+  {
+    "outputFile": "CodeSystem-DGUV-DGUVRechnung-CS-Rechnungsart.json",
+    "fshName": "DGUV_DGUVRechnung_CS_Rechnungsart",
+    "fshType": "CodeSystem",
+    "fshFile": "DGUV_DGUVRechnung_CS_Rechnungsart.fsh",
+    "startLine": 1,
+    "endLine": 10
+  },
+  {
+    "outputFile": "CodeSystem-DGUV-DGUVRechnung-CS-Rechnungskostenart.json",
+    "fshName": "DGUV_DGUVRechnung_CS_Rechnungskostenart",
+    "fshType": "CodeSystem",
+    "fshFile": "DGUV_DGUVRechnung_CS_Rechnungskostenart.fsh",
+    "startLine": 1,
     "endLine": 9
+  },
+  {
+    "outputFile": "CodeSystem-DGUV-DGUVRechnung-CS-Versicherungsfall.json",
+    "fshName": "DGUV_DGUVRechnung_CS_Versicherungsfall",
+    "fshType": "CodeSystem",
+    "fshFile": "DGUV_DGUVRechnung_CS_Versicherungsfall.fsh",
+    "startLine": 1,
+    "endLine": 9
+  },
+  {
+    "outputFile": "StructureDefinition-DGUV-DGUVRechnung-EX-Versicherungsfall.json",
+    "fshName": "DGUV_DGUVRechnung_EX_Versicherungsfall",
+    "fshType": "Extension",
+    "fshFile": "DGUV_DGUVRechnung_EX_Versicherungsfall.fsh",
+    "startLine": 1,
+    "endLine": 14
   },
   {
     "outputFile": "StructureDefinition-DGUV-DGUVRechnung-PR-AbrechnungspositionEinzelnachweis.json",
@@ -29,7 +61,7 @@
     "fshType": "Profile",
     "fshFile": "DGUV_UVRechnung_PR_AbrechnungspositionSonstige.fsh",
     "startLine": 1,
-    "endLine": 7
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-DGUV-DGUVRechnung-PR-Rechnung.json",
@@ -37,7 +69,7 @@
     "fshType": "Profile",
     "fshFile": "DGUV_UVRechnung_PR_Rechnung.fsh",
     "startLine": 1,
-    "endLine": 36
+    "endLine": 57
   },
   {
     "outputFile": "StructureDefinition-DGUV-DGUVRechnung-PR-VersichertePerson.json",
@@ -62,5 +94,29 @@
     "fshFile": "DGUV_Rechnung.fsh",
     "startLine": 3,
     "endLine": 38
+  },
+  {
+    "outputFile": "ValueSet-DGUV-DGUVRechnung-VS-Rechnungsart.json",
+    "fshName": "DGUV_DGUVRechnung_VS_Rechnungsart",
+    "fshType": "ValueSet",
+    "fshFile": "DGUV_DGUVRechnung_VS_Rechnungsart.fsh",
+    "startLine": 1,
+    "endLine": 6
+  },
+  {
+    "outputFile": "ValueSet-DGUV-DGUVRechnung-VS-Rechnungskostenart.json",
+    "fshName": "DGUV_DGUVRechnung_VS_Rechnungskostenart",
+    "fshType": "ValueSet",
+    "fshFile": "DGUV_DGUVRechnung_VS_Rechnungskostenart.fsh",
+    "startLine": 1,
+    "endLine": 6
+  },
+  {
+    "outputFile": "ValueSet-DGUV-DGUVRechnung-VS-Versicherungsfall.json",
+    "fshName": "DGUV_DGUVRechnung_VS_Versicherungsfall",
+    "fshType": "ValueSet",
+    "fshFile": "DGUV_DGUVRechnung_VS_Versicherungsfall.fsh",
+    "startLine": 1,
+    "endLine": 6
   }
 ]
